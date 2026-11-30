@@ -1,0 +1,63 @@
+1. process_creation.c
+
+This program demonstrates process creation using the fork() system call.
+
+- fork() creates a child process.
+- If pid == 0, the child process is executing.
+- If pid > 0, the parent process is executing.
+- If fork() fails, an error message is printed.
+- getpid() returns the process ID of the current process.
+
+
+2. file1.c
+
+This file contains the definition of the hello() function.
+
+The function uses printf() to display a message.
+
+The message was modified and the program was recompiled to observe the impact of linking.
+
+
+3. file2.c
+
+This file contains the main() function and the declaration of hello().
+
+The main() function calls hello(), which is defined in file1.c.
+
+Both files are compiled and linked together to produce output_program.
+
+
+4. simple_program.c
+
+This program demonstrates the role of the loader.
+
+It prints a simple message using printf().
+
+The ldd command is used to list the dynamic library dependencies of the executable.
+
+
+5. Makefile
+
+The Makefile compiles and runs the C programs.
+
+- CC specifies GCC as the compiler.
+- CFLAGS specifies the compiler warning options.
+- all builds the three executable programs.
+- process_creation compiles process_creation.c.
+- output_program compiles and links file1.c and file2.c.
+- simple_program compiles simple_program.c.
+- run executes all three programs.
+- clean removes the generated executable files.
+- .PHONY declares all, run and clean as phony targets.
+
+
+6. Process Management Commands
+
+- sleep 300 & starts a process in the background.
+- jobs lists background jobs in the current shell.
+- ps aux | grep sleep finds processes matching sleep.
+- kill PID terminates the specified sleep process.
+- kill -STOP PID pauses a process.
+- kill -CONT PID resumes a process.
+
+

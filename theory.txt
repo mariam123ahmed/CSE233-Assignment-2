@@ -1,0 +1,7 @@
+Linker:
+The linker combines object code from different
+files to produce an executable file.
+
+Loader:
+The loader loads the executable file into
+memory for execution.
